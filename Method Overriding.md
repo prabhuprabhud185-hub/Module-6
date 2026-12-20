@@ -14,7 +14,19 @@ To write a Python program that demonstrates class inheritance by creating a pare
 7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
 
 ## 💻 PROGRAM:
+```
+class Rectangle:
+    def __init__(self):
+        self.__length = 10
+        self.__breadth = 5
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
+obj = Rectangle()
+```
 
 ## OUTPUT
+<img width="668" height="93" alt="Screenshot 2026-12-20 165853" src="https://github.com/user-attachments/assets/cfcc0cce-4dc0-4a71-b42e-22f619d7197d" />
+
 
 ## RESULT
+Thus,the given program is executed Successfully.
