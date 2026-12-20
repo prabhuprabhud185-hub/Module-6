@@ -15,17 +15,21 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 ```
-class Rectangle:
-    def __init__(self):
-        self.__length = 10
-        self.__breadth = 5
-        print("Length:", self.__length)
-        print("Breadth:", self.__breadth)
-obj = Rectangle()
-```
+class Fish:
+    def type(self):
+        print("fish")
+class Shark(Fish):
+    def type(self):
+        print("shark")
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+for i in [obj_goldfish, obj_hammerhead]:
+    i.type()
+  ```
 
 ## OUTPUT
-<img width="668" height="93" alt="Screenshot 2026-12-20 165853" src="https://github.com/user-attachments/assets/cfcc0cce-4dc0-4a71-b42e-22f619d7197d" />
+<img width="676" height="90" alt="Screenshot 2026-12-20 165922" src="https://github.com/user-attachments/assets/e735a8c1-0813-4c10-a622-2fce2e1c6a79" />
+
 
 
 ## RESULT
